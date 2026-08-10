@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react"
+import { useState, useEffect } from "react"
 import bg_Bottom from "./assets/images/bg_bottom.png"
 import TradingComponent from "./components/tradingContainer" 
 
